@@ -1,0 +1,5 @@
+Négy város, 227 912 sor; Julia 1.13.5, DataFrames; Apple M2, 2026-12-28
+soronkénti ciklus a táblán: 10,445 ms, 10 931 616 bájt; ugyanaz az oszlopon: 0,195 ms, 16 bájt; groupby+combine (város, év; átlag): 2,386 ms
+Plots 1.41.6 betöltése és egy ábra Julia 1.12.6-on: első alkalommal 27,0 s (külső lemezről), utána a teljes futás 1,31–1,36 s
+25 fokos napok (napi közép) évi átlaga 1961–1990 / 1991–2020: Budapest 12,37 / 24,57; Szeged 8,27 / 18,83; Sopron 3,33 / 11,17; Nyíregyháza 3,93 / 11,07
+a középérték változása: Budapest 0,944; Szeged 0,824; Sopron 1,078; Nyíregyháza 0,791 °C

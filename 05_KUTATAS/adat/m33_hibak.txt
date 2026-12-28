@@ -1,0 +1,15 @@
+1.13.5  2026-12-28
+#39183 prod((Int8(100), Int8(100)))         10000
+#36543 dayofquarter(2020-04-01)             1
+#36406 pipeline stdin SubString             "Hello world\n"
+#39362 a' * M * a, csupa missing            [missing;;]
+#39460 copyto! háromszög, átfedő            true
+#39385 sum!(a, a)                           [0 0 0]
+#36069 kiírás sorrendje                     "line2\nline1\nline3\n"
+Stateful bejáró                             [1, 2, 3]
+mappa fájlként                              UInt8[]
+#64124 reverse                              (Int8[0, -128], Int8[], Int8[])
+#64147 BitArray                             (64, 65)
+push! egy mátrix vec-jére                   ((2, 2), 5, 0.0)
+A 2022. májusi bírálat (yuri.is/not-julia) 32 hibajegyhivatkozása, állapot 2026-12-28-án: 30 lezárva (21 a cikk előtt, 9 utána, az utolsó 2025-10-03), 2 nyitott: JuliaLang/julia #39385, #36069
+@inbounds összeg OffsetArray(collect(1.0:10.0), -5:4) tömbön: 34.0 a helyes 55.0 helyett

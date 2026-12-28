@@ -1,0 +1,7 @@
+egyezik: true true
+BLAS szál 1
+  naiv medián µs 11.75 mem 68416 db 31
+  hangolt medián µs 3.792 mem 0 db 0
+BLAS szál 4
+  naiv medián µs 12.167 mem 68416 db 31
+  hangolt medián µs 4.0 mem 0 db 0

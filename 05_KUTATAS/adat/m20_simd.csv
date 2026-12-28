@@ -1,0 +1,18 @@
+összeg;0.85925
+összeg_simd;0.1105
+sum;0.09938
+foldl;0.86148
+összeg egész;0.09008
+összeg_simd f32;0.05533
+összeg f32;0.85796
+skalár;0.85821
+skalár_gyors;0.18921
+dot;0.06975
+2x+1;0.15712
+sum x^2 tömbbel;0.29096
+sum abs2;0.12162
+5 tagú;5.46008
+sort;7.86538
+szoroz! 1000;200.63527
+mul! 1000;11.06579
+mul! 1000 egy szál;38.18517

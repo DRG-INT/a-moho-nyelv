@@ -1,0 +1,69 @@
+1.14.0-rc2
+julia> t = [3 8 1; 7 2 9; 4 6 5];
+
+julia> hol = @label keresés begin
+           for j in axes(t, 2), i in axes(t, 1)
+               t[i, j] > 8 && break keresés (i, j)
+           end
+           nothing
+       end
+(2, 3)
+
+julia> Threads.@threads [n^2 for n in 1:6]
+6-element Vector{Int64}:
+  1
+  4
+  9
+ 16
+ 25
+ 36
+
+julia> Threads.@threads [n for n in 1:20 if isodd(n) && n % 3 == 0]
+3-element Vector{Int64}:
+  3
+  9
+ 15
+
+julia> [1, 2, 3] |> tap(x -> println("itt tart: ", x)) |> sum
+itt tart: [1, 2, 3]
+6
+
+julia> typegroup
+           struct Vágány
+               kocsik::Vector{Kocsi}
+           end
+           struct Kocsi
+               hol::Union{Vágány, Nothing}
+           end
+       end
+
+julia> fieldtype(Vágány, :kocsik), fieldtype(Kocsi, :hol)
+(Vector{Kocsi}, Union{Nothing, Vágány})
+
+julia> Base.infer_return_type(() -> fetch(Threads.@spawn 1 + 1))
+Int64
+
+julia> typemax(Int) +% 1
+-9223372036854775808
+
+julia> StringView(UInt8['m', 'o', 'h', 0xc3, 0xb3])
+"mohó"
+
+julia> bitsizeof(Bool), bitsizeof(Int)
+(8, 64)
+
+julia> methods(tap)
+# 1 method for generic function "tap" from Base:
+ [1] tap(f)
+     @ operators.jl:1424
+
+julia> i = 1; hol2 = @label begin
+           while true
+               i > 100 && break
+               i *= 3
+           end
+           i
+       end
+ERROR: UndefVarError: `i` not defined in local scope
+Suggestion: check for an assignment to a local variable that shadows a global of the same name.
+

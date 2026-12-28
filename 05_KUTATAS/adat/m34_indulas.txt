@@ -1,0 +1,2 @@
+Legnagyobb memória „szia” kiírásakor: Julia 1.13.5 181 MB; Python 3 11 MB; Python NumPy-val 24 MB; Rscript 4.6.2 64 MB; Julia CSV+DataFrames betöltve 355 MB
+Üres program indulása (15 futás mediánja): Julia 77,5 ms; Python 14,7 ms; Rscript 115,6 ms   (Apple M2, 2026-12-28)

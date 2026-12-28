@@ -1,0 +1,7 @@
+# 26. fejezet: mennyibe kerul a hiba, BenchmarkTools, legkisebb ertek
+mit;ido
+szam ertelmezese sikeresen (parse);34.6 ns
+tryparse hibas szovegen;16.9 ns
+parse hibas szovegen, elkapva;60.3 us
+kivetel ketszaz hivas melyrol;727 us
+kikapcsolt @debug sor;67 ns

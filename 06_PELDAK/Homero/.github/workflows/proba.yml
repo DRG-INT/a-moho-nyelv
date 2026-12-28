@@ -1,0 +1,19 @@
+name: próba
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  proba:
+    strategy:
+      fail-fast: false
+      matrix:
+        julia: ["1.12", "1", "pre"]
+        gep: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.gep }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: julia-actions/setup-julia@v3
+        with:
+          version: ${{ matrix.julia }}
+      - uses: julia-actions/cache@v3
+      - uses: julia-actions/julia-runtest@v1

@@ -1,0 +1,5 @@
+[deps]
+Homero = "5b1f0c1e-6b0e-4a5a-9f0e-1c7d2a3e4f51"
+
+[sources]
+Homero = {path = "../Homero"}

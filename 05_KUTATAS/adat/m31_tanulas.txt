@@ -1,0 +1,5 @@
+Holnapi budapesti középhőmérséklet; tanítás 1870–1999 (47 480 nap), vizsga 2000–2025 (9496 nap); négyzetes középhiba °C
+sokévi átlag 3,982; mint ma 2,201; csillapított 2,122; Budapest két napja 2,084; négy város két napja 1,951; háló 8 sejt 1,964 1,969 1,968; háló 16 sejt 1,957 1,958 1,954 (0,18 és 0,32 s)
+súlyok (ma): Budapest 0,351, Szeged 0,136, Sopron 0,437, Nyíregyháza 0,122; (tegnap): 0,014, -0,040, -0,188, -0,017
+Metropolis, 1981–2025, évtizedes emelkedés: közép 0,499, szórás 0,072, 95 %: 0,357–0,641; P(>0,5)=0,495 (más magokkal 0,490–0,493); egyenes 0,499 ± 0,071; egylépéses autokorreláció 0,12; egymillió lépés 0,074–0,078 s
+tiszta Python (ugyanaz a ciklus, 10^6 lépés): 5,54 s; NumPy-val 10^5 lépés 0,387 s

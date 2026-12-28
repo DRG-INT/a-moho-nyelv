@@ -1,0 +1,10 @@
+# 27. fejezet: hidak mas nyelvekhez, Apple M2, Julia 1.13.5
+mit;ido
+cos a C konyvtarbol (@ccall);3.75 ns
+cos a Juliabol;5.2 ns
+mozgoatlag C-ben, egymillio elem;1.747 ms
+mozgoatlag Juliaban;1.729 ms
+qsort Julia-osszehasonlitoval, szazezer szam;14.50 ms
+sort! ugyanazon;0.689 ms
+Python-fuggveny hivasa PythonCallon at;219.6 ns
+RCall, lm() egyutthatok;3.021579 es 1.998421

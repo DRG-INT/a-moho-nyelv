@@ -1,0 +1,8 @@
+# 22. fejezet: folyamatok (Distributed), Apple M2, Julia 1.13.5
+mit;ertek;egyseg
+negy dolgozo inditasa (addprocs(4));3.16;s
+ketszazezer proba negy folyamaton;41.2;ms
+80 MB tomb elkuldese es osszegzese odaat;9.7;ms
+ugyanennek osszegzese helyben;1.2;ms
+ures hivas oda es vissza;92.7;us
+egy dolgozo memoriaja;356;MB

@@ -1,0 +1,7 @@
+Önálló programok, JuliaC 0.x, Julia 1.13.5, Apple M2, macOS, --trim=safe, --cpu-target=native, 2026-12-28
+koszon.jl          program 1 347 600 bájt; csomag 51 MB (ebből libopenblas 22 905 536 bájt); fordítás 7,8 s; indulás mediánja 23,4 ms (20 futás)
+homero.jl          program 2 903 344 bájt (benne a napi táblázat); csomag 42 MB (könyvtárak 38,518 MiB); fordítás 5,9 s; indulás mediánja 33,4 ms
+homero.jl Juliával indítva (előkészített csomaggal)  medián 160,7 ms (9 futás)
+mozgo.jl           libmozgo.dylib 1 347 296 bájt; Pythonból ctypes-szal hívva: [1.0, 1.5, 2.0, 3.0, 4.0]
+nyesés nélkül      a teljes rendszerkép bekerül: sys.dylib 181 890 720 bájt; a fordítás 60 s processzoridőben 129 s; a szerkesztés helyhiány miatt megszakadt
+nyesési hiba       println(Core.stdout, x), ahol x::Any: "Trim verify finished with 2 errors"; a homero első változata: 6 hiba, mind stdout/stderr
